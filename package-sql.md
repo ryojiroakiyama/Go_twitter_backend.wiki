@@ -2,11 +2,11 @@
 
 - mysql入れて, チュートリアル
     
-    [[Tutorial: Accessing a relational database](https://go.dev/doc/tutorial/database-access)](https://go.dev/doc/tutorial/database-access)
+    [Tutorial: Accessing a relational database](https://go.dev/doc/tutorial/database-access)
     
 - 各処理については, 下記のAccessing databasesのところで載っている
     
-    [[Documentation](https://go.dev/doc/)](https://go.dev/doc/)
+    [Documentation](https://go.dev/doc/)
     
     - database/sql パッケージ
         - DBの管理を簡素化するもの
@@ -51,12 +51,12 @@
     - トラザクションでTx系使う
 - その他参考
     
-    [[Go database/sql の操作ガイドあったんかい](https://sourjp.github.io/posts/go-db/)](https://sourjp.github.io/posts/go-db/)
+    [Go database/sql の操作ガイドあったんかい](https://sourjp.github.io/posts/go-db/)
     
 
 # sqlx
 
-[[Illustrated Guide to SQLX](https://jmoiron.github.io/sqlx/)](https://jmoiron.github.io/sqlx/)
+[Illustrated Guide to SQLX](https://jmoiron.github.io/sqlx/)
 
 sqlからの拡張機能まとめ
 
@@ -74,10 +74,10 @@ sqlからの拡張機能まとめ
         - 設定しておくと検索時高速になる
         - 設定した分のデータベースができるなどのオーバーヘッドあり
         
-        [[Indexing](https://dataschool.com/sql-optimization/how-indexing-works/)](https://dataschool.com/sql-optimization/how-indexing-works/)
+        [Indexing](https://dataschool.com/sql-optimization/how-indexing-works/)
         
     - 外部キー制約はデータ整合性とかから
     - `CONSTRAINTS 制約名 制約内容`
     - `UNIQUE`, 複数で設定すればその組み合わせの重複禁止する
     
-    [[SQLの制約の種類とその指定方法 - Qiita](https://qiita.com/Uejun/items/de02b78adbc54868d40d)](https://qiita.com/Uejun/items/de02b78adbc54868d40d)
+    [SQLの制約の種類とその指定方法 - Qiita](https://qiita.com/Uejun/items/de02b78adbc54868d40d)
